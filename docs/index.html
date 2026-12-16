@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Muscle Hexagon</title>
+<style>
+ :root { color-scheme: dark; --bg:#0f1115; --card:#181b22; --ink:#e8eaf0; --mute:#8a90a0; --acc:#5ad1a5; --prev:#7a86ff; }
+ body { margin:0; font:15px/1.5 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+ main { max-width:860px; margin:0 auto; padding:32px 20px; }
+ h1 { margin:0 0 4px; font-size:26px; } .sub { color:var(--mute); margin:0 0 24px; }
+ .grid { display:grid; grid-template-columns: minmax(280px,420px) 1fr; gap:24px; align-items:start; }
+ @media (max-width:720px) { .grid { grid-template-columns:1fr; } }
+ .card { background:var(--card); border-radius:14px; padding:18px; }
+ svg .ring { fill:none; stroke:#2a2f3a; } svg .ring.target { stroke:#4b5262; stroke-dasharray:4 4; }
+ svg .spoke { stroke:#2a2f3a; } svg .now { fill:rgba(90,209,165,.28); stroke:var(--acc); stroke-width:2.5; }
+ svg .prev { fill:none; stroke:var(--prev); stroke-width:1.5; stroke-dasharray:5 4; }
+ svg text { fill:var(--ink); text-anchor:middle; dominant-baseline:middle; font-size:13px; }
+ svg .pct { fill:var(--mute); font-size:11px; }
+ table { width:100%; border-collapse:collapse; } td,th { padding:6px 4px; text-align:left; border-bottom:1px solid #262a33; }
+ th { color:var(--mute); font-weight:500; font-size:13px; } td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+ .stats { display:flex; gap:12px; margin-bottom:16px; } .stat { flex:1; background:#11141a; border-radius:10px; padding:10px 12px; }
+ .stat b { display:block; font-size:24px; } .stat span { color:var(--mute); font-size:12px; }
+ .legend { color:var(--mute); font-size:12px; margin-top:8px; } .legend i { display:inline-block; width:18px; height:0; border-top:2px solid var(--acc); vertical-align:middle; margin-right:4px; }
+ .legend i.p { border-top:2px dashed var(--prev); margin-left:12px; }
+</style></head>
+<body><main>
+<h1>My Muscle Hexagon</h1>
+<p class="sub">Weekly training volume by muscle group &middot; updated Dec 15 2026, 21:16 by the HexCoach agent</p>
+<div class="grid">
+ <div class="card"><svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Weekly muscle volume hexagon">
+<polygon class="ring" points="210.0,159.6 253.6,184.8 253.6,235.2 210.0,260.4 166.4,235.2 166.4,184.8"/>
+<polygon class="ring target" points="210.0,109.2 297.3,159.6 297.3,260.4 210.0,310.8 122.7,260.4 122.7,159.6"/>
+<polygon class="ring" points="210.0,58.8 340.9,134.4 340.9,285.6 210.0,361.2 79.1,285.6 79.1,134.4"/>
+<line class="spoke" x1="210.0" y1="210.0" x2="210.0" y2="58.8"/>
+<text class="lbl" x="210.0" y="24.8">Chest</text>
+<text class="pct" x="210.0" y="39.8">125%</text>
+<line class="spoke" x1="210.0" y1="210.0" x2="340.9" y2="134.4"/>
+<text class="lbl" x="370.4" y="117.4">Back</text>
+<text class="pct" x="370.4" y="132.4">21%</text>
+<line class="spoke" x1="210.0" y1="210.0" x2="340.9" y2="285.6"/>
+<text class="lbl" x="370.4" y="302.6">Shoulders</text>
+<text class="pct" x="370.4" y="317.6">100%</text>
+<line class="spoke" x1="210.0" y1="210.0" x2="210.0" y2="361.2"/>
+<text class="lbl" x="210.0" y="395.2">Arms</text>
+<text class="pct" x="210.0" y="410.2">200%</text>
+<line class="spoke" x1="210.0" y1="210.0" x2="79.1" y2="285.6"/>
+<text class="lbl" x="49.6" y="302.6">Core</text>
+<text class="pct" x="49.6" y="317.6">19%</text>
+<line class="spoke" x1="210.0" y1="210.0" x2="79.1" y2="134.4"/>
+<text class="lbl" x="49.6" y="117.4">Legs</text>
+<text class="pct" x="49.6" y="132.4">0%</text>
+<polygon class="now" points="210.0,84.0 228.7,199.2 297.3,260.4 210.0,361.2 193.6,219.5 210.0,210.0"/>
+</svg>
+  <div class="legend"><i></i>this week <i class="p"></i>previous update &middot; dashed ring = 100% of weekly target</div></div>
+ <div class="card">
+  <div class="stats"><div class="stat"><b>56.7</b><span>coverage score</span></div>
+   <div class="stat"><b>8.2</b><span>evenness score</span></div>
+   <div class="stat"><b>1</b><span>updates logged</span></div></div>
+  <table><tr><th>Group</th><th class="n">Sets</th><th class="n">Target</th><th class="n">Last trained</th></tr><tr><td>Chest</td><td class='n'>15.0</td><td class='n'>12</td><td class='n'>today</td></tr><tr><td>Back</td><td class='n'>3.0</td><td class='n'>14</td><td class='n'>4.1 d ago</td></tr><tr><td>Shoulders</td><td class='n'>10.0</td><td class='n'>10</td><td class='n'>today</td></tr><tr><td>Arms</td><td class='n'>24.0</td><td class='n'>12</td><td class='n'>today</td></tr><tr><td>Core</td><td class='n'>1.5</td><td class='n'>8</td><td class='n'>2.1 d ago</td></tr><tr><td>Legs</td><td class='n'>0.0</td><td class='n'>16</td><td class='n'>never</td></tr></table>
+ </div>
+</div>
+</main></body></html>
